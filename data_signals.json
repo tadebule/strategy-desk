@@ -1,40 +1,40 @@
 {
-    "last_updated": "December 03, 2026 at 07:22 AM",
+    "last_updated": "December 04, 2026 at 02:51 PM",
     "articles": [
         {
             "firm": "McKinsey & Company",
-            "title": "Geopolitics and the geometry of global trade: December 2026 update",
-            "link": "https://www.mckinsey.com/mgi/our-research/global-trade-regional-updates",
-            "summary": "",
-            "fetched_at": "2026-12-03 07:22:11"
+            "title": "Heeding the call to serve: An interview with Doug Beck",
+            "link": "https://www.mckinsey.com/industries/public-sector/our-insights/heeding-the-call-to-serve-an-interview-with-doug-beck",
+            "summary": "The former Apple executive, combat veteran, and Defense Innovation Unit director discusses service-oriented leadership, AI’s fundamental questions, and how collaboration can shape America’s future.",
+            "fetched_at": "2026-12-04 14:51:58"
         },
         {
             "firm": "McKinsey & Company",
-            "title": "How federal leaders can help unlock US defense manufacturing",
-            "link": "https://www.mckinsey.com/industries/public-sector/our-insights/how-federal-leaders-can-help-unlock-us-defense-manufacturing",
-            "summary": "A survey of 150 US defense suppliers reveals how government and industry can work together to achieve the production levels required to meet surging demand.",
-            "fetched_at": "2026-12-03 07:22:11"
+            "title": "Author Talks: Why broken hierarchies are so hard to fix",
+            "link": "https://www.mckinsey.com/featured-insights/mckinsey-on-books/author-talks-why-broken-hierarchies-are-so-hard-to-fix",
+            "summary": "Hierarchies can help organizations thrive—or leave employees competing for power and recognition. Stanford professor Nir Halevy explores what separates healthy hierarchies from harmful ones.",
+            "fetched_at": "2026-12-04 14:51:58"
         },
         {
             "firm": "McKinsey & Company",
-            "title": "The AI value gap: Adoption everywhere, value still emerging",
-            "link": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/the-ai-value-gap-adoption-everywhere-value-still-emerging",
-            "summary": "AI adoption is widespread, but its impact has yet to appear in most companies’ earnings. Closing that gap requires more than deploying new technology: organizations need to rethink how they operate to convert AI investments into measurable, lasting value.",
-            "fetched_at": "2026-12-03 07:22:11"
+            "title": "Not too big or too small: The Goldilocks level for rewiring government",
+            "link": "https://www.mckinsey.com/industries/public-sector/our-insights/not-too-big-or-too-small-the-goldilocks-level-for-rewiring-government",
+            "summary": "The key to scaling government digital transformations may lie in choosing the right unit of change: end-to-end domains rather than individual use cases or entire agencies.",
+            "fetched_at": "2026-12-04 14:51:58"
         },
         {
             "firm": "McKinsey & Company",
-            "title": "Agentic supply chain: A new operating model for a volatile world",
-            "link": "https://www.mckinsey.com/capabilities/operations/our-insights/agentic-supply-chain-a-new-operating-model-for-a-volatile-world",
-            "summary": "Resilience doesn’t mean redundancy everywhere. Leaders can keep core operations lean, make structural moves to target the biggest risks, and use AI agents to act before shortages hit.",
-            "fetched_at": "2026-12-03 07:22:11"
+            "title": "AI is changing the way consumers shop. Are CMOs ready?",
+            "link": "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/ai-is-changing-the-way-consumers-shop-are-cmos-ready",
+            "summary": "The era of campaign-centric marketing is fast becoming obsolete—yet fewer than 10 percent of marketing functions have rebuilt their work to keep pace. Five capabilities can help CMOs close the gap.",
+            "fetched_at": "2026-12-04 14:51:58"
         },
         {
             "firm": "McKinsey & Company",
-            "title": "Fixing the AI bottleneck: Get more value from the compute you already have",
-            "link": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/fixing-the-ai-bottleneck-get-more-value-from-the-compute-you-already-have",
-            "summary": "Smarter allocation of compute could be worth $68 billion of additional economic value.",
-            "fetched_at": "2026-12-03 07:22:11"
+            "title": "Insurance’s moonshot: Automated, end-to-end claims processing",
+            "link": "https://www.mckinsey.com/industries/financial-services/our-insights/insurances-moonshot-automated-end-to-end-claims-processing",
+            "summary": "Assured CEO and Cofounder Justin Lewis-Weber weighs in on how AI could move the efficient frontier in claims and achieve a goal long thought to be impossible.",
+            "fetched_at": "2026-12-04 14:51:58"
         }
     ]
 }
