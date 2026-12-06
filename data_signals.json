@@ -1,40 +1,40 @@
 {
-    "last_updated": "December 05, 2026 at 03:38 PM",
+    "last_updated": "December 06, 2026 at 03:40 PM",
     "articles": [
         {
             "firm": "McKinsey & Company",
             "title": "Reflections from COP31: For companies, ‘a practical shift to action’",
             "link": "https://www.mckinsey.com/capabilities/sustainability/our-insights/reflections-from-cop31-for-companies-a-practical-shift-to-action",
             "summary": "The official negotiations did not result in an agreement, but the United Nations Conference of the Parties in Antalya highlighted the business case for climate action—whether the threefold returns on adaptation spending or increasingly cost-competitive clean technologies.",
-            "fetched_at": "2026-12-05 15:38:47"
+            "fetched_at": "2026-12-06 15:40:31"
         },
         {
             "firm": "McKinsey & Company",
             "title": "Heeding the call to serve: An interview with Doug Beck",
             "link": "https://www.mckinsey.com/industries/public-sector/our-insights/heeding-the-call-to-serve-an-interview-with-doug-beck",
             "summary": "The former Apple executive, combat veteran, and Defense Innovation Unit director discusses service-oriented leadership, AI’s fundamental questions, and how collaboration can shape America’s future.",
-            "fetched_at": "2026-12-05 15:38:47"
+            "fetched_at": "2026-12-06 15:40:31"
         },
         {
             "firm": "McKinsey & Company",
             "title": "Bridging the AI value gap",
             "link": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/bridging-the-ai-value-gap",
             "summary": "Capturing value from AI isn’t a technology problem—it’s an organizational one. Business leaders need to move away from scattered experiments to a full redesign of their operating model.",
-            "fetched_at": "2026-12-05 15:38:47"
+            "fetched_at": "2026-12-06 15:40:31"
         },
         {
             "firm": "McKinsey & Company",
             "title": "Author Talks: Why broken hierarchies are so hard to fix",
             "link": "https://www.mckinsey.com/featured-insights/mckinsey-on-books/author-talks-why-broken-hierarchies-are-so-hard-to-fix",
             "summary": "Hierarchies can help organizations thrive—or leave employees competing for power and recognition. Stanford professor Nir Halevy explores what separates healthy hierarchies from harmful ones.",
-            "fetched_at": "2026-12-05 15:38:47"
+            "fetched_at": "2026-12-06 15:40:31"
         },
         {
             "firm": "McKinsey & Company",
             "title": "Not too big or too small: The Goldilocks level for rewiring government",
             "link": "https://www.mckinsey.com/industries/public-sector/our-insights/not-too-big-or-too-small-the-goldilocks-level-for-rewiring-government",
             "summary": "The key to scaling government digital transformations may lie in choosing the right unit of change: end-to-end domains rather than individual use cases or entire agencies.",
-            "fetched_at": "2026-12-05 15:38:47"
+            "fetched_at": "2026-12-06 15:40:31"
         }
     ]
 }
