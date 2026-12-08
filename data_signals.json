@@ -1,40 +1,40 @@
 {
-    "last_updated": "December 06, 2026 at 03:40 PM",
+    "last_updated": "December 08, 2026 at 06:27 PM",
     "articles": [
         {
             "firm": "McKinsey & Company",
-            "title": "Reflections from COP31: For companies, ‘a practical shift to action’",
-            "link": "https://www.mckinsey.com/capabilities/sustainability/our-insights/reflections-from-cop31-for-companies-a-practical-shift-to-action",
-            "summary": "The official negotiations did not result in an agreement, but the United Nations Conference of the Parties in Antalya highlighted the business case for climate action—whether the threefold returns on adaptation spending or increasingly cost-competitive clean technologies.",
-            "fetched_at": "2026-12-06 15:40:31"
+            "title": "Where physical and digital AI meet: A talk with Trimble CEO Rob Painter",
+            "link": "https://www.mckinsey.com/industries/engineering-construction-and-building-materials/our-insights/where-physical-and-digital-ai-meet-a-talk-with-trimble-ceo-rob-painter",
+            "summary": "The leader reflects on his company’s evolution from GPS pioneer to construction technology leader and on how AI could transform the way the built world is designed and constructed.",
+            "fetched_at": "2026-12-08 18:27:52"
         },
         {
             "firm": "McKinsey & Company",
-            "title": "Heeding the call to serve: An interview with Doug Beck",
-            "link": "https://www.mckinsey.com/industries/public-sector/our-insights/heeding-the-call-to-serve-an-interview-with-doug-beck",
-            "summary": "The former Apple executive, combat veteran, and Defense Innovation Unit director discusses service-oriented leadership, AI’s fundamental questions, and how collaboration can shape America’s future.",
-            "fetched_at": "2026-12-06 15:40:31"
+            "title": "More than machines: Building community on the gym floor",
+            "link": "https://www.mckinsey.com/industries/consumer-packaged-goods/our-insights/more-than-machines-building-community-on-the-gym-floor",
+            "summary": "Informed customers aren’t always loyal ones. Life Fitness / Hammer Strength CEO Jim Pisani explains why his executives spend time in the field and what that’s taught him about keeping people engaged.",
+            "fetched_at": "2026-12-08 18:27:52"
         },
         {
             "firm": "McKinsey & Company",
-            "title": "Bridging the AI value gap",
-            "link": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/bridging-the-ai-value-gap",
-            "summary": "Capturing value from AI isn’t a technology problem—it’s an organizational one. Business leaders need to move away from scattered experiments to a full redesign of their operating model.",
-            "fetched_at": "2026-12-06 15:40:31"
+            "title": "Granularity of growth in a turbulent era",
+            "link": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/granularity-of-growth-in-a-turbulent-era",
+            "summary": "The growth engines of the past decade are faltering, but others are accelerating. New technologies can help leaders find pockets of profitable growth amid disruptive trends.",
+            "fetched_at": "2026-12-08 18:27:52"
         },
         {
             "firm": "McKinsey & Company",
-            "title": "Author Talks: Why broken hierarchies are so hard to fix",
-            "link": "https://www.mckinsey.com/featured-insights/mckinsey-on-books/author-talks-why-broken-hierarchies-are-so-hard-to-fix",
-            "summary": "Hierarchies can help organizations thrive—or leave employees competing for power and recognition. Stanford professor Nir Halevy explores what separates healthy hierarchies from harmful ones.",
-            "fetched_at": "2026-12-06 15:40:31"
+            "title": "Mastering the high-stakes art of pharma production ramp-ups",
+            "link": "https://www.mckinsey.com/capabilities/operations/our-insights/mastering-the-high-stakes-art-of-pharma-production-ramp-ups",
+            "summary": "As a historic wave of investment brings new manufacturing facilities online, pharma companies can maximize the value of their capital expenditure through ramp-up excellence.",
+            "fetched_at": "2026-12-08 18:27:52"
         },
         {
             "firm": "McKinsey & Company",
-            "title": "Not too big or too small: The Goldilocks level for rewiring government",
-            "link": "https://www.mckinsey.com/industries/public-sector/our-insights/not-too-big-or-too-small-the-goldilocks-level-for-rewiring-government",
-            "summary": "The key to scaling government digital transformations may lie in choosing the right unit of change: end-to-end domains rather than individual use cases or entire agencies.",
-            "fetched_at": "2026-12-06 15:40:31"
+            "title": "‘Guardrails before scale’ key to speed in agentic software development",
+            "link": "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/guardrails-before-scale-key-to-speed-in-agentic-software-development",
+            "summary": "Sonatype CEO Bhagwat Swaroop makes a case for redesigning software development around continuous verification, developer-native governance, and machine-speed guardrails.",
+            "fetched_at": "2026-12-08 18:27:52"
         }
     ]
 }
