@@ -1,40 +1,40 @@
 {
-    "last_updated": "December 08, 2026 at 06:27 PM",
+    "last_updated": "December 09, 2026 at 09:00 PM",
     "articles": [
         {
             "firm": "McKinsey & Company",
-            "title": "Where physical and digital AI meet: A talk with Trimble CEO Rob Painter",
-            "link": "https://www.mckinsey.com/industries/engineering-construction-and-building-materials/our-insights/where-physical-and-digital-ai-meet-a-talk-with-trimble-ceo-rob-painter",
-            "summary": "The leader reflects on his company’s evolution from GPS pioneer to construction technology leader and on how AI could transform the way the built world is designed and constructed.",
-            "fetched_at": "2026-12-08 18:27:52"
+            "title": "Why fair financing matters for economic mobility",
+            "link": "https://www.mckinsey.com/institute-for-economic-mobility/overview/why-fair-financing-matters-for-economic-mobility",
+            "summary": "Author Antony Bugg-Levine explains how expanding access to fair financing can help Americans turn hard work and opportunity into ownership, security, and mobility.",
+            "fetched_at": "2026-12-09 20:59:58"
         },
         {
             "firm": "McKinsey & Company",
-            "title": "More than machines: Building community on the gym floor",
-            "link": "https://www.mckinsey.com/industries/consumer-packaged-goods/our-insights/more-than-machines-building-community-on-the-gym-floor",
-            "summary": "Informed customers aren’t always loyal ones. Life Fitness / Hammer Strength CEO Jim Pisani explains why his executives spend time in the field and what that’s taught him about keeping people engaged.",
-            "fetched_at": "2026-12-08 18:27:52"
+            "title": "The next phase of AI infrastructure",
+            "link": "https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/the-next-phase-of-ai-infrastructure",
+            "summary": "Vertiv CEO Giordano Albertazzi on why integration, efficiency, scale, and speed will define the decade ahead for data centers.",
+            "fetched_at": "2026-12-09 20:59:58"
         },
         {
             "firm": "McKinsey & Company",
-            "title": "Granularity of growth in a turbulent era",
-            "link": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/granularity-of-growth-in-a-turbulent-era",
-            "summary": "The growth engines of the past decade are faltering, but others are accelerating. New technologies can help leaders find pockets of profitable growth amid disruptive trends.",
-            "fetched_at": "2026-12-08 18:27:52"
+            "title": "Don’t sell to yesterday’s tourist: Ten new shifts in Chinese travel",
+            "link": "https://www.mckinsey.com/industries/travel/our-insights/dont-sell-to-yesterdays-tourist-ten-new-shifts-in-chinese-travel",
+            "summary": "Evolving spending choices, booking habits, and AI usage are defining the next wave of growth for Chinese travelers.",
+            "fetched_at": "2026-12-09 20:59:58"
         },
         {
             "firm": "McKinsey & Company",
-            "title": "Mastering the high-stakes art of pharma production ramp-ups",
-            "link": "https://www.mckinsey.com/capabilities/operations/our-insights/mastering-the-high-stakes-art-of-pharma-production-ramp-ups",
-            "summary": "As a historic wave of investment brings new manufacturing facilities online, pharma companies can maximize the value of their capital expenditure through ramp-up excellence.",
-            "fetched_at": "2026-12-08 18:27:52"
+            "title": "M3 CEO Itaru Tanimura: A philosophy of continuous challenge",
+            "link": "https://www.mckinsey.com/featured-insights/future-of-asia/m3-ceo-itaru-tanimura-a-philosophy-of-continuous-challenge",
+            "summary": "Itaru Tanimura, one of Japan’s leading executives, unpacks his journey to success with M3.",
+            "fetched_at": "2026-12-09 20:59:58"
         },
         {
             "firm": "McKinsey & Company",
-            "title": "‘Guardrails before scale’ key to speed in agentic software development",
-            "link": "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/guardrails-before-scale-key-to-speed-in-agentic-software-development",
-            "summary": "Sonatype CEO Bhagwat Swaroop makes a case for redesigning software development around continuous verification, developer-native governance, and machine-speed guardrails.",
-            "fetched_at": "2026-12-08 18:27:52"
+            "title": "Retail banking: Is remote advisory the key to keeping your customers?",
+            "link": "https://www.mckinsey.com/industries/financial-services/our-insights/retail-banking-is-remote-advisory-the-key-to-keeping-your-customers",
+            "summary": "Neobanks and AI agents are reshaping customer expectations. Remote advisory offers retail banks a way to compete by deepening customer relationships.",
+            "fetched_at": "2026-12-09 20:59:58"
         }
     ]
 }
