@@ -1,40 +1,40 @@
 {
-    "last_updated": "December 12, 2026 at 10:11 PM",
+    "last_updated": "December 13, 2026 at 09:38 PM",
     "articles": [
         {
             "firm": "McKinsey & Company",
             "title": "The more AI can do, the more purpose matters",
             "link": "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/the-more-ai-can-do-the-more-purpose-matters",
             "summary": "AI expands possibilities, but people determine which ones are worth pursuing. As human work becomes more about judgment, purpose helps employees make choices aligned with the organization’s goals.",
-            "fetched_at": "2026-12-12 22:11:58"
+            "fetched_at": "2026-12-13 21:38:20"
         },
         {
             "firm": "McKinsey & Company",
             "title": "AI’s next power play: Perspectives on the future of AI infrastructure",
             "link": "https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/ais-next-power-play-perspectives-on-the-future-of-ai-infrastructure",
             "summary": "Data centers in space, advanced cooling, nuclear energy: New technologies and innovations could dramatically transform AI infrastructure over the next two decades.",
-            "fetched_at": "2026-12-12 22:11:58"
+            "fetched_at": "2026-12-13 21:38:20"
         },
         {
             "firm": "McKinsey & Company",
             "title": "Scaling agentic AI across the healthcare revenue cycle",
             "link": "https://www.mckinsey.com/industries/healthcare/our-insights/scaling-agentic-ai-across-the-healthcare-revenue-cycle",
             "summary": "Most health systems now use AI in the revenue cycle, but few have seen tangible results. Success stems from partnering across functions and building agentic systems for orchestration, intelligence, and quality control.",
-            "fetched_at": "2026-12-12 22:11:58"
+            "fetched_at": "2026-12-13 21:38:20"
         },
         {
             "firm": "McKinsey & Company",
             "title": "Supply chain resilience in a semiconductor-powered world",
             "link": "https://www.mckinsey.com/industries/semiconductors/our-insights/supply-chain-resilience-in-a-semiconductor-powered-world",
             "summary": "Amid rising risks of obsolescence and geopolitical disruptions, manufacturers that treat chip choices as strategic decisions and establish long-term supply stability will gain a competitive advantage.",
-            "fetched_at": "2026-12-12 22:11:58"
+            "fetched_at": "2026-12-13 21:38:20"
         },
         {
             "firm": "McKinsey & Company",
             "title": "How AI Labs at Salesforce is putting AI to work across the enterprise",
             "link": "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/how-ai-labs-at-salesforce-is-putting-ai-to-work-across-the-enterprise",
             "summary": "Kaylin Voss, chief revenue officer of Salesforce’s AI Labs, explains how the business, which operates like a venture firm inside Salesforce, uses AI to help sales teams spend more time with customers.",
-            "fetched_at": "2026-12-12 22:11:58"
+            "fetched_at": "2026-12-13 21:38:20"
         }
     ]
 }
