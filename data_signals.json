@@ -1,40 +1,40 @@
 {
-    "last_updated": "December 16, 2026 at 02:20 AM",
+    "last_updated": "December 16, 2026 at 05:15 PM",
     "articles": [
+        {
+            "firm": "McKinsey & Company",
+            "title": "Agents need master data management, and it needs them",
+            "link": "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/agents-need-master-data-management-and-it-needs-them",
+            "summary": "AI agents are both dependents and orchestrators of master data. They need organized data to operate but can also do the work of keeping it organized, accessible, and trustworthy.",
+            "fetched_at": "2026-12-16 17:14:59"
+        },
         {
             "firm": "McKinsey & Company",
             "title": "AI in the Australian for-purpose sector: How to pilot safely",
             "link": "https://www.mckinsey.com/au/our-insights/ai-in-the-australian-for-purpose-sector-how-to-pilot-safely",
             "summary": "Choose a meaningful workflow—not another AI tool—to test value, manage risk, and build confidence across your organisation.",
-            "fetched_at": "2026-12-16 02:20:17"
+            "fetched_at": "2026-12-16 17:14:59"
         },
         {
             "firm": "McKinsey & Company",
             "title": "Europe on the move: A conversation with EQT’s Christian Sinding",
             "link": "https://www.mckinsey.com/featured-insights/insights-on-europe/podcasts-and-videos/europe-on-the-move-a-conversation-with-eqts-christian-sinding",
             "summary": "The Scaleup Europe Fund, a blend of public and private capital, and managed by EQT Group, is providing the funding to keep Europe’s top deep-tech scale-ups at home and growing.",
-            "fetched_at": "2026-12-16 02:20:17"
+            "fetched_at": "2026-12-16 17:14:59"
         },
         {
             "firm": "McKinsey & Company",
             "title": "McKinsey Global Institute: 2026 in charts",
             "link": "https://www.mckinsey.com/mgi/our-research/mckinsey-global-institute-2026-in-charts",
             "summary": "Here are some of the McKinsey Global Institute’s favorite data visualizations from 2026.",
-            "fetched_at": "2026-12-16 02:20:17"
+            "fetched_at": "2026-12-16 17:14:59"
         },
         {
             "firm": "McKinsey & Company",
             "title": "The trust imperative: Getting AI-era financial metrics right",
             "link": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/the-trust-imperative-getting-ai-era-financial-metrics-right",
             "summary": "Our study revealed flaws in how popular LLMs retrieve figures and calculate metrics. Here’s what investors, analysts, and CFOs need to know.",
-            "fetched_at": "2026-12-16 02:20:17"
-        },
-        {
-            "firm": "McKinsey & Company",
-            "title": "Rethinking work for the AI era: A conversation with UKG’s Prakash Kota",
-            "link": "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/rethinking-work-for-the-ai-era-a-conversation-with-ukgs-prakash-kota",
-            "summary": "UKG’s chief transformation officer explains why companies should redesign work around AI and why the people side of change matters most for progress.",
-            "fetched_at": "2026-12-16 02:20:17"
+            "fetched_at": "2026-12-16 17:14:59"
         }
     ]
 }
