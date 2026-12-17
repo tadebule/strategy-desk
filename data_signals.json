@@ -1,40 +1,40 @@
 {
-    "last_updated": "December 16, 2026 at 05:15 PM",
+    "last_updated": "December 17, 2026 at 01:06 PM",
     "articles": [
         {
             "firm": "McKinsey & Company",
             "title": "Agents need master data management, and it needs them",
             "link": "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/agents-need-master-data-management-and-it-needs-them",
             "summary": "AI agents are both dependents and orchestrators of master data. They need organized data to operate but can also do the work of keeping it organized, accessible, and trustworthy.",
-            "fetched_at": "2026-12-16 17:14:59"
+            "fetched_at": "2026-12-17 13:06:53"
+        },
+        {
+            "firm": "McKinsey & Company",
+            "title": "The future of US consumer credit cards: Competing beyond the rewards race",
+            "link": "https://www.mckinsey.com/industries/financial-services/our-insights/the-future-of-us-consumer-cards-competing-beyond-the-rewards-race",
+            "summary": "As the rewards-based model reaches saturation, issuers need to evolve the ways in which they compete. Three new models could change the game.",
+            "fetched_at": "2026-12-17 13:06:53"
+        },
+        {
+            "firm": "McKinsey & Company",
+            "title": "Competing in an escalation era: Six strategies for tech, media, and telecom",
+            "link": "https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/competing-in-an-escalation-era-six-strategies-for-tech-media-and-telecom",
+            "summary": "Tech, media, and telecom companies have helped build today’s AI-driven economy. Yet to compete in this dynamic era, many may have to choose a new strategy built around a unique advantage they can escalate.",
+            "fetched_at": "2026-12-17 13:06:53"
         },
         {
             "firm": "McKinsey & Company",
             "title": "AI in the Australian for-purpose sector: How to pilot safely",
             "link": "https://www.mckinsey.com/au/our-insights/ai-in-the-australian-for-purpose-sector-how-to-pilot-safely",
             "summary": "Choose a meaningful workflow—not another AI tool—to test value, manage risk, and build confidence across your organisation.",
-            "fetched_at": "2026-12-16 17:14:59"
+            "fetched_at": "2026-12-17 13:06:53"
         },
         {
             "firm": "McKinsey & Company",
             "title": "Europe on the move: A conversation with EQT’s Christian Sinding",
             "link": "https://www.mckinsey.com/featured-insights/insights-on-europe/podcasts-and-videos/europe-on-the-move-a-conversation-with-eqts-christian-sinding",
             "summary": "The Scaleup Europe Fund, a blend of public and private capital, and managed by EQT Group, is providing the funding to keep Europe’s top deep-tech scale-ups at home and growing.",
-            "fetched_at": "2026-12-16 17:14:59"
-        },
-        {
-            "firm": "McKinsey & Company",
-            "title": "McKinsey Global Institute: 2026 in charts",
-            "link": "https://www.mckinsey.com/mgi/our-research/mckinsey-global-institute-2026-in-charts",
-            "summary": "Here are some of the McKinsey Global Institute’s favorite data visualizations from 2026.",
-            "fetched_at": "2026-12-16 17:14:59"
-        },
-        {
-            "firm": "McKinsey & Company",
-            "title": "The trust imperative: Getting AI-era financial metrics right",
-            "link": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/the-trust-imperative-getting-ai-era-financial-metrics-right",
-            "summary": "Our study revealed flaws in how popular LLMs retrieve figures and calculate metrics. Here’s what investors, analysts, and CFOs need to know.",
-            "fetched_at": "2026-12-16 17:14:59"
+            "fetched_at": "2026-12-17 13:06:53"
         }
     ]
 }
