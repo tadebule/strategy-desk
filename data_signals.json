@@ -1,40 +1,40 @@
 {
-    "last_updated": "December 17, 2026 at 01:06 PM",
+    "last_updated": "December 18, 2026 at 12:46 PM",
     "articles": [
         {
             "firm": "McKinsey & Company",
-            "title": "Agents need master data management, and it needs them",
-            "link": "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/agents-need-master-data-management-and-it-needs-them",
-            "summary": "AI agents are both dependents and orchestrators of master data. They need organized data to operate but can also do the work of keeping it organized, accessible, and trustworthy.",
-            "fetched_at": "2026-12-17 13:06:53"
+            "title": "China’s Rising Fashion Stars: From Domestic Champions to Global Challengers",
+            "link": "https://www.mckinsey.com/cn/our-insights/our-insights/chinese-fashion-brands-rise-from-domestic-champions-to-global-challengers",
+            "summary": "For decades, international fashion companies have viewed China primarily as a major consumer market and a critical link in their global supply chains. Increasingly, however, they need to look at China through another lens: as a source of formidable new competitors.",
+            "fetched_at": "2026-12-18 12:46:57"
         },
         {
             "firm": "McKinsey & Company",
-            "title": "The future of US consumer credit cards: Competing beyond the rewards race",
-            "link": "https://www.mckinsey.com/industries/financial-services/our-insights/the-future-of-us-consumer-cards-competing-beyond-the-rewards-race",
-            "summary": "As the rewards-based model reaches saturation, issuers need to evolve the ways in which they compete. Three new models could change the game.",
-            "fetched_at": "2026-12-17 13:06:53"
+            "title": "Pricing to win in corporate and commercial banking",
+            "link": "https://www.mckinsey.com/industries/financial-services/our-insights/pricing-to-win-in-corporate-and-commercial-banking",
+            "summary": "When pricing is done well, it can deepen relationships, improve profitability, and help support a bank’s growth strategy.",
+            "fetched_at": "2026-12-18 12:46:57"
         },
         {
             "firm": "McKinsey & Company",
-            "title": "Competing in an escalation era: Six strategies for tech, media, and telecom",
-            "link": "https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/competing-in-an-escalation-era-six-strategies-for-tech-media-and-telecom",
-            "summary": "Tech, media, and telecom companies have helped build today’s AI-driven economy. Yet to compete in this dynamic era, many may have to choose a new strategy built around a unique advantage they can escalate.",
-            "fetched_at": "2026-12-17 13:06:53"
+            "title": "Beyond the balance sheet: Technology is reshaping commercial deposits",
+            "link": "https://www.mckinsey.com/industries/financial-services/our-insights/beyond-the-balance-sheet-technology-is-reshaping-commercial-deposits",
+            "summary": "As technology transforms corporate liquidity, banks will need to move beyond deposit-centric strategies and compete for a deeper role in client workflows.",
+            "fetched_at": "2026-12-18 12:46:57"
         },
         {
             "firm": "McKinsey & Company",
-            "title": "AI in the Australian for-purpose sector: How to pilot safely",
-            "link": "https://www.mckinsey.com/au/our-insights/ai-in-the-australian-for-purpose-sector-how-to-pilot-safely",
-            "summary": "Choose a meaningful workflow—not another AI tool—to test value, manage risk, and build confidence across your organisation.",
-            "fetched_at": "2026-12-17 13:06:53"
+            "title": "How agentic modernization can break the tech-debt spiral to enable AI at scale",
+            "link": "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/how-agentic-modernization-can-break-the-tech-debt-spiral-to-enable-ai-at-scale",
+            "summary": "AI won’t automatically make legacy modernization easy. But it can help companies understand their technology estates to simplify scope before they modernize and then accelerate delivery.",
+            "fetched_at": "2026-12-18 12:46:57"
         },
         {
             "firm": "McKinsey & Company",
-            "title": "Europe on the move: A conversation with EQT’s Christian Sinding",
-            "link": "https://www.mckinsey.com/featured-insights/insights-on-europe/podcasts-and-videos/europe-on-the-move-a-conversation-with-eqts-christian-sinding",
-            "summary": "The Scaleup Europe Fund, a blend of public and private capital, and managed by EQT Group, is providing the funding to keep Europe’s top deep-tech scale-ups at home and growing.",
-            "fetched_at": "2026-12-17 13:06:53"
+            "title": "Out-invent, don’t out-execute: Noubar Afeyan on turning ideas into companies",
+            "link": "https://www.mckinsey.com/industries/life-sciences/our-insights/out-invent-dont-out-execute-noubar-afeyan-on-turning-ideas-into-companies",
+            "summary": "The founder and CEO of Flagship Pioneering and cofounder and chairman of Moderna explains how future-back thinking and tackling uncertainty have led to the formation of 130-plus new companies.",
+            "fetched_at": "2026-12-18 12:46:57"
         }
     ]
 }
