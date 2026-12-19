@@ -1,40 +1,40 @@
 {
-    "last_updated": "December 18, 2026 at 12:46 PM",
+    "last_updated": "December 19, 2026 at 12:09 PM",
     "articles": [
+        {
+            "firm": "McKinsey & Company",
+            "title": "Leading change at a legacy institution: Lessons from the World Bank",
+            "link": "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/leading-change-at-a-legacy-institution-lessons-from-the-world-bank",
+            "summary": "The World Bank’s goals have profound real-world impact, from wider access to electricity to better healthcare. Achieving them means transforming how people work, think, and make decisions every day.",
+            "fetched_at": "2026-12-19 12:09:19"
+        },
         {
             "firm": "McKinsey & Company",
             "title": "China’s Rising Fashion Stars: From Domestic Champions to Global Challengers",
             "link": "https://www.mckinsey.com/cn/our-insights/our-insights/chinese-fashion-brands-rise-from-domestic-champions-to-global-challengers",
             "summary": "For decades, international fashion companies have viewed China primarily as a major consumer market and a critical link in their global supply chains. Increasingly, however, they need to look at China through another lens: as a source of formidable new competitors.",
-            "fetched_at": "2026-12-18 12:46:57"
+            "fetched_at": "2026-12-19 12:09:19"
+        },
+        {
+            "firm": "McKinsey & Company",
+            "title": "Economic conditions outlook, 2026",
+            "link": "https://www.mckinsey.com/mgi/our-research/economic-conditions-outlook",
+            "summary": "Our latest survey on economic sentiment finds that technological change is increasingly top of mind for respondents—for both its potential risks and its opportunities for growth.",
+            "fetched_at": "2026-12-19 12:09:19"
         },
         {
             "firm": "McKinsey & Company",
             "title": "Pricing to win in corporate and commercial banking",
             "link": "https://www.mckinsey.com/industries/financial-services/our-insights/pricing-to-win-in-corporate-and-commercial-banking",
             "summary": "When pricing is done well, it can deepen relationships, improve profitability, and help support a bank’s growth strategy.",
-            "fetched_at": "2026-12-18 12:46:57"
+            "fetched_at": "2026-12-19 12:09:19"
         },
         {
             "firm": "McKinsey & Company",
             "title": "Beyond the balance sheet: Technology is reshaping commercial deposits",
             "link": "https://www.mckinsey.com/industries/financial-services/our-insights/beyond-the-balance-sheet-technology-is-reshaping-commercial-deposits",
             "summary": "As technology transforms corporate liquidity, banks will need to move beyond deposit-centric strategies and compete for a deeper role in client workflows.",
-            "fetched_at": "2026-12-18 12:46:57"
-        },
-        {
-            "firm": "McKinsey & Company",
-            "title": "How agentic modernization can break the tech-debt spiral to enable AI at scale",
-            "link": "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/how-agentic-modernization-can-break-the-tech-debt-spiral-to-enable-ai-at-scale",
-            "summary": "AI won’t automatically make legacy modernization easy. But it can help companies understand their technology estates to simplify scope before they modernize and then accelerate delivery.",
-            "fetched_at": "2026-12-18 12:46:57"
-        },
-        {
-            "firm": "McKinsey & Company",
-            "title": "Out-invent, don’t out-execute: Noubar Afeyan on turning ideas into companies",
-            "link": "https://www.mckinsey.com/industries/life-sciences/our-insights/out-invent-dont-out-execute-noubar-afeyan-on-turning-ideas-into-companies",
-            "summary": "The founder and CEO of Flagship Pioneering and cofounder and chairman of Moderna explains how future-back thinking and tackling uncertainty have led to the formation of 130-plus new companies.",
-            "fetched_at": "2026-12-18 12:46:57"
+            "fetched_at": "2026-12-19 12:09:19"
         }
     ]
 }
