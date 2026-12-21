@@ -1,40 +1,40 @@
 {
-    "last_updated": "December 20, 2026 at 12:18 PM",
+    "last_updated": "December 21, 2026 at 03:24 PM",
     "articles": [
-        {
-            "firm": "McKinsey & Company",
-            "title": "China’s Rising Fashion Stars: From Domestic Champions to Global Challengers",
-            "link": "https://www.mckinsey.com/cn/our-insights/our-insights/chinese-fashion-brands-rise-from-domestic-champions-to-global-challengers",
-            "summary": "For decades, international fashion companies have viewed China primarily as a major consumer market and a critical link in their global supply chains. Increasingly, however, they need to look at China through another lens: as a source of formidable new competitors.",
-            "fetched_at": "2026-12-20 12:18:03"
-        },
         {
             "firm": "McKinsey & Company",
             "title": "Leading change at a legacy institution: Lessons from the World Bank",
             "link": "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/leading-change-at-a-legacy-institution-lessons-from-the-world-bank",
             "summary": "The World Bank’s goals have profound real-world impact, from wider access to electricity to better healthcare. Achieving them means transforming how people work, think, and make decisions every day.",
-            "fetched_at": "2026-12-20 12:18:03"
+            "fetched_at": "2026-12-21 15:23:58"
+        },
+        {
+            "firm": "McKinsey & Company",
+            "title": "China’s Rising Fashion Stars: From Domestic Champions to Global Challengers",
+            "link": "https://www.mckinsey.com/cn/our-insights/our-insights/chinese-fashion-brands-rise-from-domestic-champions-to-global-challengers",
+            "summary": "For decades, international fashion companies have viewed China primarily as a major consumer market and a critical link in their global supply chains. Increasingly, however, they need to look at China through another lens: as a source of formidable new competitors.",
+            "fetched_at": "2026-12-21 15:23:58"
         },
         {
             "firm": "McKinsey & Company",
             "title": "Economic conditions outlook, 2026",
             "link": "https://www.mckinsey.com/mgi/our-research/economic-conditions-outlook",
             "summary": "Our latest survey on economic sentiment finds that technological change is increasingly top of mind for respondents—for both its potential risks and its opportunities for growth.",
-            "fetched_at": "2026-12-20 12:18:03"
+            "fetched_at": "2026-12-21 15:23:58"
         },
         {
             "firm": "McKinsey & Company",
             "title": "Pricing to win in corporate and commercial banking",
             "link": "https://www.mckinsey.com/industries/financial-services/our-insights/pricing-to-win-in-corporate-and-commercial-banking",
             "summary": "When pricing is done well, it can deepen relationships, improve profitability, and help support a bank’s growth strategy.",
-            "fetched_at": "2026-12-20 12:18:03"
+            "fetched_at": "2026-12-21 15:23:58"
         },
         {
             "firm": "McKinsey & Company",
             "title": "Beyond the balance sheet: Technology is reshaping commercial deposits",
             "link": "https://www.mckinsey.com/industries/financial-services/our-insights/beyond-the-balance-sheet-technology-is-reshaping-commercial-deposits",
             "summary": "As technology transforms corporate liquidity, banks will need to move beyond deposit-centric strategies and compete for a deeper role in client workflows.",
-            "fetched_at": "2026-12-20 12:18:03"
+            "fetched_at": "2026-12-21 15:23:58"
         }
     ]
 }
