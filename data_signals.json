@@ -1,40 +1,40 @@
 {
-    "last_updated": "December 24, 2026 at 01:54 PM",
+    "last_updated": "December 25, 2026 at 01:48 PM",
     "articles": [
         {
             "firm": "McKinsey & Company",
             "title": "2026: The year in charts—UK edition",
             "link": "https://www.mckinsey.com/uk/our-insights/2026-the-year-in-charts-uk-edition",
             "summary": "Nine charts paint a picture of the UK economy—including how it compares with other G7 countries on innovation and technology and where AI could create value.",
-            "fetched_at": "2026-12-24 13:54:15"
-        },
-        {
-            "firm": "McKinsey & Company",
-            "title": "Leading change at a legacy institution: Lessons from the World Bank",
-            "link": "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/leading-change-at-a-legacy-institution-lessons-from-the-world-bank",
-            "summary": "The World Bank’s goals have profound real-world impact, from wider access to electricity to better healthcare. Achieving them means transforming how people work, think, and make decisions every day.",
-            "fetched_at": "2026-12-24 13:54:15"
+            "fetched_at": "2026-12-25 13:48:11"
         },
         {
             "firm": "McKinsey & Company",
             "title": "China’s Rising Fashion Stars: From Domestic Champions to Global Challengers",
             "link": "https://www.mckinsey.com/cn/our-insights/our-insights/chinese-fashion-brands-rise-from-domestic-champions-to-global-challengers",
             "summary": "For decades, international fashion companies have viewed China primarily as a major consumer market and a critical link in their global supply chains. Increasingly, however, they need to look at China through another lens: as a source of formidable new competitors.",
-            "fetched_at": "2026-12-24 13:54:15"
+            "fetched_at": "2026-12-25 13:48:11"
+        },
+        {
+            "firm": "McKinsey & Company",
+            "title": "Leading change at a legacy institution: Lessons from the World Bank",
+            "link": "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/leading-change-at-a-legacy-institution-lessons-from-the-world-bank",
+            "summary": "The World Bank’s goals have profound real-world impact, from wider access to electricity to better healthcare. Achieving them means transforming how people work, think, and make decisions every day.",
+            "fetched_at": "2026-12-25 13:48:11"
         },
         {
             "firm": "McKinsey & Company",
             "title": "Economic conditions outlook, 2026",
             "link": "https://www.mckinsey.com/mgi/our-research/economic-conditions-outlook",
             "summary": "Our latest survey on economic sentiment finds that technological change is increasingly top of mind for respondents—for both its potential risks and its opportunities for growth.",
-            "fetched_at": "2026-12-24 13:54:15"
+            "fetched_at": "2026-12-25 13:48:11"
         },
         {
             "firm": "McKinsey & Company",
             "title": "Pricing to win in corporate and commercial banking",
             "link": "https://www.mckinsey.com/industries/financial-services/our-insights/pricing-to-win-in-corporate-and-commercial-banking",
             "summary": "When pricing is done well, it can deepen relationships, improve profitability, and help support a bank’s growth strategy.",
-            "fetched_at": "2026-12-24 13:54:15"
+            "fetched_at": "2026-12-25 13:48:11"
         }
     ]
 }
